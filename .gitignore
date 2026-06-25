@@ -1,0 +1,19 @@
+# Unreal Engine 5 .gitignore
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.opensdf
+*.opendb
+*.sdf
+*.suo
+*.user
+*.userosscache
+*.sln
+*.xcodeproj
+*.xcworkspace
+build/
+# Opcional: ignorar archivos de sistema
+.DS_Store
+Thumbs.db
